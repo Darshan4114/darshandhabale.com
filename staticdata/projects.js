@@ -204,6 +204,25 @@ export const projects = [
     website: 'https://mirsolutions.in/'
   },
   {
+    id: 18,
+    slug: 'acoustix',
+    title: 'Acoustix: Website for a Mumbai Music School',
+    client: 'Acoustix, The Music People',
+    clientWebsite: 'https://acoustix.music/',
+    role: 'Web Developer',
+    summary:
+      'The website for Acoustix, a music school with centres across Mumbai. It presents guitar, piano, keyboard, drums and tabla courses, a play-based Music Foundation programme for preschoolers, and the school’s studio, karaoke and event services, with centre timings, reviews and a gallery, in a playful design that suits its young students.',
+    points: [
+      'Courses and activities for every age group',
+      'Centre locations and batch timings',
+      'Studio, karaoke and event services',
+      'Reviews carousel and gallery',
+      'Playful, mobile-friendly design'
+    ],
+    image: '/img/portfolio/acoustix/hero.jpg',
+    website: 'https://acoustix.music/'
+  },
+  {
     id: 11,
     slug: 'clear-claim',
     title: 'Clear Claim: Tax Manager Landing Page',
