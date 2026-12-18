@@ -2,6 +2,7 @@
 // Every project gets a case study at /portfolio/<slug>.
 //  - `talkingHead`: Vimeo/YouTube embed URL for the case study video (optional).
 //  - `clientWebsite`: optional link for the client name on the case study.
+//  - `imageFit`: 'contain' for portrait images so the whole shot shows in the card (default 'cover').
 //  - `imageDir`: folder in /public/img/portfolio holding `<imageDir>-N.png` screenshots.
 //  - The written article lives in src/mdx/case-studies/<slug>.mdx (optional).
 //  - Testimonials link here through their `projects` field in app/testimonials.js.
@@ -133,6 +134,7 @@ export const projects = [
       'Email templates'
     ],
     image: '/img/portfolio/air3x3/display/hero.gif',
+    imageFit: 'contain',
     website: 'https://air3x3.com/'
   },
   {
@@ -314,6 +316,7 @@ export const projects = [
       'Responsive Design'
     ],
     image: '/img/portfolio/babydojo/display/hero.gif',
+    imageFit: 'contain',
     website: 'https://babydojo-next-1.vercel.app/'
   }
 ].map((project) => ({ ...project, link: `/portfolio/${project.slug}` }));

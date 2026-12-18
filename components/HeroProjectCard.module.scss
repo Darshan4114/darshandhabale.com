@@ -97,12 +97,15 @@
 
     .projectImage {
       border-right: 1px solid #ddd;
-      height: 15rem;
+      height: auto;
+      min-height: 15rem;
+      align-self: stretch;
       width: 10rem;
     }
 
     .projectAbout {
       width: 10rem;
+      min-width: 0;
     }
   }
 }

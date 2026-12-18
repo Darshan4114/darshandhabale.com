@@ -221,6 +221,7 @@ const Home = () => {
                     vouchedBy={vouchersFor(project.slug)}
                     title={project.title}
                     image={project.image}
+                    imageFit={project.imageFit}
                     video={project.video}
                     description={project.description}
                     points={project.points}

@@ -2,15 +2,15 @@ import Image from 'next/image';
 import Link from 'next/link';
 import styl from './ProjectCard.module.scss';
 
-function ProjectCard({ id, title, image, video, description, points, link, website, vouchedBy = [] }) {
+function ProjectCard({ id, title, image, imageFit = 'cover', video, description, points, link, website, vouchedBy = [] }) {
   return (
     <div className={styl.projectCard} key={id}>
-      <div className={styl.projectImage}>
+      <div className={`${styl.projectImage} ${imageFit === 'contain' ? styl.contain : ''}`}>
         {image && (
           <Image
             src={image}
             fill
-            style={{ objectFit: 'cover' }}
+            style={imageFit === 'contain' ? { objectFit: 'contain' } : { objectFit: 'cover', objectPosition: 'left top' }}
             alt={title}
             sizes="(max-width: 768px) 70vw, 20vw"
           />
@@ -22,7 +22,7 @@ function ProjectCard({ id, title, image, video, description, points, link, websi
         )}
         {video && (
           <video
-            style={{ objectFit: 'cover', width: '100%', height: '100%' }}
+            style={{ objectFit: 'cover', objectPosition: 'left top', position: 'absolute', inset: 0, width: '100%', height: '100%' }}
             muted
             autoPlay
             loop
