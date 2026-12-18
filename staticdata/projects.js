@@ -44,6 +44,28 @@ export const projects = [
     website: 'https://app.mazaclass.com/'
   },
   {
+    id: 17,
+    slug: 'quantum-proxies',
+    title: 'Quantum Proxies: Proxy and Server Commerce Platform',
+    client: 'Quantum Proxies',
+    clientWebsite: 'https://quantumproxies.net/',
+    period: 'Nov 2024 – Mar 2025',
+    role: 'Backend & Full Stack Developer',
+    stack: ['Node.js', 'Express', 'MongoDB', 'Stripe', 'Next.js', 'TypeScript', 'React Query', 'Tailwind CSS', 'Docker'],
+    summary:
+      'Quantum Proxies sells ISP, residential and mobile proxies, plus dedicated servers, to teams running high-volume scraping and automation, and now serves 2,000+ active users. I built the backend that runs the business: Stripe checkout and recurring subscriptions with renewals and cancellations, an order pipeline that delivers proxies automatically after payment, stock-aware fulfilment across several upstream proxy providers behind one API, and Discord login. I also co-built the customer dashboard where users buy, generate and track their proxies, and set up the admin panel for products, orders, users and revenue.',
+    points: [
+      'Stripe checkout, subscriptions and webhooks',
+      'Proxies delivered automatically after payment',
+      'One API over multiple upstream proxy providers',
+      'Customer dashboard with live usage',
+      'Admin panel for products, orders, users and revenue'
+    ],
+    video: '/img/portfolio/quantum-proxies/quantum-proxies.webm',
+    imageDir: 'quantum-proxies',
+    website: 'https://quantumproxies.net/'
+  },
+  {
     id: 3,
     slug: 'kabbie',
     title: 'Kabbie: The Cab Management Application',
@@ -66,7 +88,6 @@ export const projects = [
     slug: 'crazico',
     title: 'Crazi Co: VentureMind.ai and an AI Site Generator',
     client: 'Crazi Co',
-    clientWebsite: 'https://crazi.co/',
     period: 'Dec 2023 – Jul 2025',
     role: 'Cloud & Backend Developer',
     summary:
@@ -210,8 +231,7 @@ export const projects = [
       'Responsive Design'
     ],
     image: '/img/portfolio/sfdi/hero.gif',
-    imageDir: 'sfdi',
-    website: 'https://learn.sfdi.in/'
+    imageDir: 'sfdi'
   },
   {
     id: 13,
@@ -241,8 +261,7 @@ export const projects = [
       'Beautiful Animations',
       'Responsive Design'
     ],
-    image: '/img/portfolio/uncodez/uncodez.gif',
-    website: 'https://uncodez.io/'
+    image: '/img/portfolio/uncodez/uncodez.gif'
   },
   {
     id: 15,
