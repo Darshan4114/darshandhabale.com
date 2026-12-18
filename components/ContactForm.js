@@ -35,7 +35,7 @@ export default function ContactForm() {
     return (
         <form className={styl.ctaForm} id='lead-form' onSubmit={handleSubmit}>
             <label htmlFor='email'>Email</label>
-            <input placeholder='spiderman@gmail.com' name='email' id='email' />
+            <input placeholder='you@company.com' name='email' id='email' />
             <label htmlFor='message'>Message</label>
             <textarea rows={3} name='message' placeholder='Hey! I really like your projects!' />
             <button>

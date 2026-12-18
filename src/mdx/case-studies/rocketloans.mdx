@@ -1,0 +1,24 @@
+---
+title: A rule engine for loan origination on Salesforce
+excerpt: Lending rules lived in configuration, not code, so new loan products shipped without a deploy.
+date: "2026-12-18"
+---
+
+## The problem
+
+Rocket Loans runs its US personal loan origination on Salesforce. Every loan product moves an application through the same broad stages (application, credit, underwriting, approval, funding), but the rules inside each stage differ by product, and they change often.
+
+Hard-coding those rules in Apex meant every product change became a development ticket, a test cycle and a deployment. Configuration was slow, and the people who understood the lending rules could not change them.
+
+## What I built
+
+**A table-driven, no-code workflow rule engine in Apex.** Each rule is a configuration record: which stage it applies to, what it checks on the loan application, and what happens when it matches. The engine reads the rules for an application's current stage, evaluates them, and applies the result. Adding a product or changing a rule means editing configuration, not code.
+
+**A reusable LWC component library** for the loan screens, so new product UIs were assembled from existing components instead of built from scratch.
+
+## The result
+
+- Configuring a new Salesforce loan product took significantly less time, because most of the work moved from code to configuration.
+- The engine and the component library were later reused on other client projects at Koncero.
+
+The illustration above shows how the engine is structured. The rules and values in it are samples, not client data.

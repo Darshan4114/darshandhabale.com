@@ -99,6 +99,7 @@ export const projects = [
       'AI site generator: 100+ sites, 80% less dev time'
     ],
     stack: ['Node.js', 'Express.js microservices', 'MongoDB', 'OpenAI API', 'ElevenLabs'],
+    image: '/img/portfolio/venturemind/hero.jpg',
     website: 'https://www.venturemind.ai/'
   },
   {
@@ -150,6 +151,7 @@ export const projects = [
       'Reused across client projects'
     ],
     stack: ['Salesforce', 'Apex', 'Lightning Web Components', 'SOQL'],
+    image: '/img/portfolio/rocketloans/hero.svg',
     website: 'https://www.rocketloans.com/'
   },
   {
@@ -167,6 +169,7 @@ export const projects = [
       'Node.js integrations'
     ],
     stack: ['React', 'Node.js'],
+    image: '/img/portfolio/bagachat/hero.jpg',
     website: 'https://bagachat.com/'
   },
   {
@@ -180,7 +183,8 @@ export const projects = [
     points: [
       'Frontend and backend',
       'Built alongside the mechanical design'
-    ]
+    ],
+    image: '/img/portfolio/bendtester/hero.svg'
   },
   {
     id: 10,
@@ -196,6 +200,7 @@ export const projects = [
       'MirSolutions.in website',
       'Pre-launch pitfalls caught'
     ],
+    image: '/img/portfolio/smart-tutor/hero.png',
     website: 'https://mirsolutions.in/'
   },
   {

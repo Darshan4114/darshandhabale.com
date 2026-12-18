@@ -52,7 +52,7 @@ export default function CaseStudyExtras({ slug, article }) {
                   {vouches.map((testimonial) => (
                     <li className={styl.testimonial} key={testimonial.name}>
                       <Rating />
-                      <p>“{testimonial.testimonial}”</p>
+                      <p style={{ whiteSpace: "pre-line" }}>“{testimonial.testimonial}”</p>
                       <TestimonialClient testimonial={testimonial} />
                     </li>
                   ))}

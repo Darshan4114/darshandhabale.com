@@ -61,16 +61,13 @@ function ProjectCard({ id, title, image, video, description, points, link, websi
             ) : (
               <button disabled> Case study in progress</button>
             )}
-          {website
-            ? (
-              <button>
-                <a href={website} target="_blank" key={id}>
-                  Visit site
-                </a>
-              </button>
-            ) : (
-              <button disabled> Live site not avaiable</button>
-            )}
+          {website && (
+            <button>
+              <a href={website} target="_blank" key={id}>
+                Visit site
+              </a>
+            </button>
+          )}
         </div>
       </div>
     </div>

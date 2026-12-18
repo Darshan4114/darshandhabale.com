@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef3f6"/>
+      <stop offset="1" stop-color="#dfe7ec"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9d1d8"/>
+      <stop offset="1" stop-color="#8a96a1"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f4a5e"/>
+      <stop offset="1" stop-color="#22394a"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1c26"/>
+      <stop offset="1" stop-color="#14262f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <!-- floor -->
+  <rect y="760" width="1440" height="140" fill="#cdd7de"/>
+  <ellipse cx="400" cy="770" rx="300" ry="22" fill="#b4c0c8"/>
+  <ellipse cx="1060" cy="770" rx="290" ry="20" fill="#b4c0c8"/>
+
+  <!-- MACHINE -->
+  <!-- base -->
+  <rect x="140" y="660" width="520" height="100" rx="10" fill="url(#frame)"/>
+  <rect x="140" y="660" width="520" height="10" rx="5" fill="#4b6a80"/>
+  <!-- columns -->
+  <rect x="170" y="180" width="60" height="480" fill="url(#frame)"/>
+  <rect x="570" y="180" width="60" height="480" fill="url(#frame)"/>
+  <rect x="170" y="180" width="10" height="480" fill="#4b6a80"/>
+  <rect x="570" y="180" width="10" height="480" fill="#4b6a80"/>
+  <!-- crosshead -->
+  <rect x="150" y="150" width="500" height="80" rx="8" fill="url(#frame)"/>
+  <rect x="150" y="150" width="500" height="10" rx="5" fill="#4b6a80"/>
+  <!-- hydraulic cylinder -->
+  <rect x="360" y="230" width="80" height="120" fill="#e9b949"/>
+  <rect x="360" y="230" width="16" height="120" fill="#f5d27a"/>
+  <rect x="385" y="350" width="30" height="110" fill="url(#steel)"/>
+  <!-- punch (former) -->
+  <path d="M340 460 H460 L420 520 Q400 540 380 520 Z" fill="#5b6b78"/>
+  <path d="M340 460 H460 L452 472 H348 Z" fill="#7d8c98"/>
+  <!-- supports / rollers -->
+  <rect x="240" y="600" width="70" height="60" fill="#3e5a6e"/>
+  <rect x="490" y="600" width="70" height="60" fill="#3e5a6e"/>
+  <circle cx="275" cy="590" r="24" fill="url(#steel)" stroke="#5d6a75" stroke-width="3"/>
+  <circle cx="525" cy="590" r="24" fill="url(#steel)" stroke="#5d6a75" stroke-width="3"/>
+  <!-- bent metal specimen -->
+  <path d="M200 548 Q275 560 330 580 Q400 600 470 580 Q525 560 600 548" fill="none" stroke="#a7b3bd" stroke-width="22" stroke-linecap="round"/>
+  <path d="M200 543 Q275 555 330 575 Q400 595 470 575 Q525 555 600 543" fill="none" stroke="#e4eaee" stroke-width="5" stroke-linecap="round"/>
+  <!-- load cell label -->
+  <rect x="455" y="250" width="120" height="44" rx="6" fill="#ffffff" stroke="#2f4a5e" stroke-width="2"/>
+  <text x="515" y="278" text-anchor="middle" font-size="18" font-weight="600" fill="#2f4a5e">Load cell</text>
+  <line x1="455" y1="272" x2="440" y2="300" stroke="#2f4a5e" stroke-width="2"/>
+  <!-- controller box -->
+  <rect x="660" y="560" width="110" height="200" rx="10" fill="#2f4a5e"/>
+  <rect x="680" y="585" width="70" height="40" rx="4" fill="#9fe3b5"/>
+  <circle cx="695" cy="660" r="10" fill="#e3594b"/>
+  <circle cx="735" cy="660" r="10" fill="#e9b949"/>
+  <rect x="680" y="690" width="70" height="8" rx="4" fill="#4b6a80"/>
+  <rect x="680" y="708" width="70" height="8" rx="4" fill="#4b6a80"/>
+  <!-- cables -->
+  <path d="M575 272 C700 272 700 560 715 560" fill="none" stroke="#1d2b35" stroke-width="6"/>
+  <path d="M770 650 C840 650 840 600 880 600" fill="none" stroke="#1d2b35" stroke-width="8"/>
+
+  <!-- COMPUTER -->
+  <rect x="1010" y="640" width="100" height="110" fill="#3b4a55"/>
+  <rect x="930" y="735" width="260" height="24" rx="8" fill="#2c3943"/>
+  <rect x="860" y="170" width="480" height="480" rx="22" fill="#2c3943"/>
+  <rect x="884" y="194" width="432" height="432" rx="10" fill="url(#screen)"/>
+  <text x="910" y="236" font-size="22" font-weight="600" fill="#e8f1f5">Stress vs strain</text>
+  <text x="1290" y="236" text-anchor="end" font-size="16" fill="#8fb3c4">Live</text>
+  <circle cx="1240" cy="230" r="6" fill="#4cd68a"/>
+  <!-- grid -->
+  <g stroke="#23404d" stroke-width="1">
+    <line x1="940" y1="290" x2="1290" y2="290"/>
+    <line x1="940" y1="360" x2="1290" y2="360"/>
+    <line x1="940" y1="430" x2="1290" y2="430"/>
+    <line x1="940" y1="500" x2="1290" y2="500"/>
+    <line x1="1010" y1="270" x2="1010" y2="570"/>
+    <line x1="1080" y1="270" x2="1080" y2="570"/>
+    <line x1="1150" y1="270" x2="1150" y2="570"/>
+    <line x1="1220" y1="270" x2="1220" y2="570"/>
+  </g>
+  <!-- axes -->
+  <line x1="940" y1="570" x2="1295" y2="570" stroke="#8fb3c4" stroke-width="3"/>
+  <line x1="940" y1="570" x2="940" y2="265" stroke="#8fb3c4" stroke-width="3"/>
+  <text x="1295" y="600" text-anchor="end" font-size="16" fill="#8fb3c4">Strain</text>
+  <text x="920" y="420" font-size="16" fill="#8fb3c4" transform="rotate(-90 920 420)" text-anchor="middle">Stress</text>
+  <!-- curve: elastic, yield, hardening, necking -->
+  <path d="M940 570 L995 360 Q1003 338 1015 345 Q1030 352 1045 335 Q1110 280 1180 272 Q1225 270 1250 300 Q1262 318 1268 350" fill="none" stroke="#ffb547" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1268" cy="350" r="7" fill="#ff6b5b"/>
+  <circle cx="1003" cy="340" r="6" fill="#ffffff"/>
+  <text x="1010" y="325" font-size="14" fill="#cfe2ea">Yield</text>
+  <text x="1160" y="258" font-size="14" fill="#cfe2ea">Max load</text>
+  <text x="1262" y="378" font-size="14" fill="#ff9d91" text-anchor="end">Fracture</text>
+</svg>

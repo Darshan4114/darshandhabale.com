@@ -42,6 +42,9 @@ const Home = () => {
         Impact-Site-Verification: 162dd117-5eac-41c1-96e4-35799a5ca888
       </p>
       <div className={styl.container}>
+        <a href="https://dhabale.com" className={styl.sfBanner}>
+          Hiring for Salesforce or AI integration work? <span>dhabale.com →</span>
+        </a>
         <section className={styl.hero}>
           <div>
             <svg
@@ -208,11 +211,6 @@ const Home = () => {
               </Link>
               .{" "}
             </p>
-            <p style={{ margin: "0 0.5rem 0.5rem", fontSize: "0.9rem" }}>
-              &#40; Prefer case studies, sites linked here are not production
-              sites, but still require you to create accounts for full
-              experience. &#41;
-            </p>
             {projects.length > 0 &&
               projects
                 .slice(0, 3)
@@ -230,15 +228,6 @@ const Home = () => {
                     website={project.website}
                   />
                 ))}
-          </div>
-        </section>
-
-        <div className={styl.crimeTape} />
-
-        <section className={styl.ctaForm2}>
-          <div>
-            <h2>Want to message me about something?</h2>
-            <ContactForm />
           </div>
         </section>
 
