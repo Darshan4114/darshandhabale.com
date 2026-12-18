@@ -49,7 +49,7 @@ export const projects = [
     title: 'Quantum Proxies: Proxy and Server Commerce Platform',
     client: 'Quantum Proxies',
     clientWebsite: 'https://quantumproxies.net/',
-    period: 'Nov 2024 – Mar 2025',
+    period: '2024',
     role: 'Backend & Full Stack Developer',
     stack: ['Node.js', 'Express', 'MongoDB', 'Stripe', 'Next.js', 'TypeScript', 'React Query', 'Tailwind CSS', 'Docker'],
     summary:
